@@ -1,4 +1,4 @@
-/* ============ RISTO TEMPLATE JS ============ */
+/* ============ TEMPLATE JS ============ */
 document.addEventListener('DOMContentLoaded', () => {
   const $ = id => document.getElementById(id);
 

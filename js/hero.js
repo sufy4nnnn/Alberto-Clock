@@ -8,7 +8,7 @@ const TOTAL = FILES.length;
 const CALLOUTS = [
   { at: 0.22, range: 0.07, x: 0.50, y: 0.28, side: "left",  title: "Sapphire crystal", text: "Scratch-resistant glass that keeps the dial clear." },
   { at: 0.29, range: 0.07, x: 0.50, y: 0.58, side: "left",  title: "Automatic movement", text: "Powered by the motion of your wrist." },
-  { at: 0.47, range: 0.07, x: 0.50, y: 0.32, side: "right", title: "Olive-green dial", text: "Hand-finished with a sunray texture." },
+  { at: 0.47, range: 0.07, x: 0.50, y: 0.32, side: "right", title: "Black dial", text: "Hand-finished with a sunray texture." },
   { at: 0.54, range: 0.07, x: 0.50, y: 0.66, side: "right", title: "Two-tone case", text: "Steel and gold, built to last." },
 ];
 
