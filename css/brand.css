@@ -1,0 +1,180 @@
+/* ===== BRAND PAGE STYLES ===== */
+.brand-hero {
+  position: relative;
+  height: 55vh;
+  min-height: 380px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  overflow: hidden;
+  margin-top: 0;
+}
+.brand-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 50%, #2b2b2b 100%);
+  z-index: -2;
+}
+.brand-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 30% 40%, rgba(212,175,55,.25), transparent 60%);
+  z-index: -1;
+}
+.brand-hero-content { padding: 0 24px; }
+.brand-hero small {
+  letter-spacing: 4px;
+  font-size: 12px;
+  color: #d4af37;
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 12px;
+}
+.brand-hero h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-weight: 400;
+  margin: 0 0 14px;
+  color: #fff;
+}
+.brand-hero p {
+  max-width: 640px;
+  margin: 0 auto;
+  font-size: 1.05rem;
+  color: #cfcfcf;
+  line-height: 1.7;
+}
+
+/* Breadcrumb */
+.breadcrumb {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 28px 24px 0;
+  font-size: 14px;
+  color: #777;
+}
+.breadcrumb a { color: #333; text-decoration: none; }
+.breadcrumb a:hover { color: #d4af37; }
+.breadcrumb span { margin: 0 8px; color: #bbb; }
+
+/* Brand toolbar */
+.brand-toolbar {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+  justify-content: space-between;
+}
+.brand-toolbar h2 {
+  font-family: 'Jost', sans-serif;
+  font-size: 1.6rem;
+  font-weight: 500;
+  margin: 0;
+  color: #111;
+}
+.brand-toolbar .count {
+  color: #888;
+  font-size: .9rem;
+  margin-left: 10px;
+  font-weight: 400;
+}
+.brand-toolbar select {
+  padding: 10px 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-family: 'Jost', sans-serif;
+  background: #fff;
+  cursor: pointer;
+  outline: none;
+}
+.brand-toolbar select:focus { border-color: #d4af37; }
+
+/* Reuse your existing .grid / .card styles if available;
+   these are safe fallbacks */
+.brand-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px 80px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 28px;
+}
+
+.brand-empty {
+  text-align: center;
+  padding: 60px 24px;
+  color: #888;
+  grid-column: 1 / -1;
+}
+.brand-empty i { font-size: 3rem; color: #ddd; margin-bottom: 16px; display: block; }
+
+/* Pagination */
+.brand-pagination {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 24px 80px;
+}
+.brand-pagination a, .brand-pagination span {
+  min-width: 42px;
+  height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  border: 1px solid #e5e5e5;
+  color: #333;
+  text-decoration: none;
+  font-family: 'Jost', sans-serif;
+  transition: .2s;
+}
+.brand-pagination a:hover { border-color: #d4af37; color: #d4af37; }
+.brand-pagination .active {
+  background: #111;
+  color: #fff;
+  border-color: #111;
+}
+
+/* Brand CTA strip */
+.brand-cta {
+  background: linear-gradient(135deg, #111 0%, #222 100%);
+  color: #fff;
+  text-align: center;
+  padding: 64px 24px;
+}
+.brand-cta h3 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 2.4rem;
+  margin: 0 0 12px;
+  color: #d4af37;
+}
+.brand-cta p { color: #ccc; margin: 0 0 24px; }
+.brand-cta a {
+  display: inline-block;
+  padding: 14px 36px;
+  background: #d4af37;
+  color: #111;
+  text-decoration: none;
+  font-family: 'Jost', sans-serif;
+  font-weight: 600;
+  letter-spacing: 1px;
+  border-radius: 30px;
+  transition: .25s;
+}
+.brand-cta a:hover { background: #fff; }
+
+/* Make active nav link highlight */
+.nav-links a.active,
+.side-menu a.active { color: #d4af37; font-weight: 600; }
+
+@media (max-width: 600px) {
+  .brand-toolbar { flex-direction: column; align-items: flex-start; }
+  .brand-grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 16px; }
+}
